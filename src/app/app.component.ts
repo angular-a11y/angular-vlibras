@@ -4,10 +4,11 @@ import { NucleusAngularApp } from 'nucleus-angular';
 import pkg from '../../package.json';
 import pkgNPM from '../../projects/angular-vlibras/package.json';
 import { ExampleVlibras } from './example/example.component';
+import { AngularVlibras } from '../../projects/angular-vlibras/src/public-api';
 import { ExampleComponent } from './app.example';
 @Component({
     selector: 'app-root',
-    imports: [NucleusAngularApp, ExampleVlibras],
+    imports: [NucleusAngularApp, ExampleVlibras, AngularVlibras],
     templateUrl: './app.component.html',
     changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './app.component.scss'
@@ -41,7 +42,7 @@ export class AppComponent {
         },
         {
           name: 'Usage',
-          language: 'tsx',
+          language: 'typescript',
           content: ExampleComponent,
         },
       ],

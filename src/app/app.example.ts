@@ -1,16 +1,15 @@
-export const ExampleComponent = `// Example Component
-import { Component } from '@angular/core';
+export const ExampleComponent = `import { Component } from '@angular/core';
 import { AngularVlibras } from 'angular-vlibras';
 
 @Component({
-  selector: 'app-angular',
+  selector: 'app-root',
+  imports: [AngularVlibras],
   template: \`
     <angular-vlibras
       position="bottom-right"
       avatar="guga"
-      opacity="0.8"
+      [opacity]="0.8"
     />
   \`,
 })
-export class AppAngular { }
-`;
+export class App {}`;
