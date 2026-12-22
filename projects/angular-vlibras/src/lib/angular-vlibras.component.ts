@@ -1,9 +1,10 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { AvatarOption, mapPosition, WidgetPosition } from './utils';
 
 @Component({
   selector: 'angular-vlibras',
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   templateUrl: 'angular-vlibras.component.html',
 })
 export class AngularVlibras {

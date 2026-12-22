@@ -102,20 +102,21 @@
     "angular-vlibras": {
       "projectType": "library",
       "root": "projects/angular-vlibras",
-      "sourceRoot": "projects/angular-vlibras/src",
+      "sourceRoot": "projects/angular-vlibras",
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/angular-vlibras/ng-package.json"
+            "tsConfig": "projects/angular-vlibras/tsconfig.lib.json",
+            "outputPath": "dist/angular-vlibras"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/angular-vlibras/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/angular-vlibras/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
