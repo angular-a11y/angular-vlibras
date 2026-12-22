@@ -38,12 +38,9 @@ describe('AppComponent', () => {
     expect(svgElement).toBeTruthy();
   });
 
-  it('should have the main and content divs', () => {
+  it('should render the nucleus main area', () => {
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    const mainDiv = compiled.querySelector('main.main');
-    const contentDiv = compiled.querySelector('div.content');
-    expect(mainDiv).toBeTruthy();
-    expect(contentDiv).toBeTruthy();
+    expect(compiled.querySelector('main.nucleus-main')).toBeTruthy();
   });
 });
