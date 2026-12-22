@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { NucleusAngularApp } from 'nucleus-angular';
 
 import pkg from '../../package.json';
@@ -9,6 +9,7 @@ import { ExampleComponent } from './app.example';
     selector: 'app-root',
     imports: [NucleusAngularApp, ExampleVlibras],
     templateUrl: './app.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './app.component.scss'
 })
 export class AppComponent {

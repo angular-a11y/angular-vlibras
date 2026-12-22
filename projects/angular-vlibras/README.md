@@ -16,6 +16,18 @@ ou com yarn:
 yarn add angular-vlibras
 ```
 
+## Compatibilidade
+
+| angular-vlibras | Angular |
+| --- | --- |
+| 2.x | 21.2+ / 22.x |
+| 1.x | 18.x / 19.x / 20.x / 21.x |
+| 0.x | 18.x |
+
+Para desenvolver neste repositório é necessário Node.js `^22.22.3 || ^24.15.0` (mesmo requisito do Angular 22).
+
+Usa uma versão mais antiga do Angular? Instale a major correspondente, por exemplo `npm install angular-vlibras@1`.
+
 ## Uso
 
 Após a instalação, siga os passos abaixo para integrar o widget VLibras em sua aplicação Angular:
